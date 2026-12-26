@@ -22,7 +22,7 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-         with:
+        with:
           packages: ''
           log-accepted-android-sdk-licenses: true
 
